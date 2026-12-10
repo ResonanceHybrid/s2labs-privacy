@@ -117,7 +117,7 @@
 
     <section id="sheetdoc">
       <h2>2. SheetDoc (com.s2labs.sheetdoc) — Local On-Device File Processing</h2>
-      <p><strong>SheetDoc</strong> is built for offline document reading and format conversion (XLSX, XLS, CSV, TSV, PDF, DOCX, JSON, and TXT).</p>
+      <p><strong>SheetDoc</strong> is built for offline document reading and format conversion (XLSX, CSV, TSV, PDF, DOCX, JSON, and TXT).</p>
       <ul>
         <li><strong>No Server Uploads:</strong> All files you open, view, search, or convert in SheetDoc are processed strictly locally on your device. S2Labs never uploads, transmits, reads, or stores your documents on any remote server.</li>
         <li><strong>Zero Personal Data Collection:</strong> SheetDoc v1 does not require user accounts and does not include third-party advertising or behavioral analytics SDKs.</li>
@@ -125,32 +125,43 @@
       </ul>
     </section>
 
+    <section id="kuccho">
+      <h2>3. Kuccho Cleaner (com.s2labs.kuccho) — On-Device Media Organizer</h2>
+      <p><strong>Kuccho Cleaner</strong> helps you review, organize, and delete unwanted photos, videos, screenshots, downloads, and audio files using swipe gestures entirely on your device.</p>
+      <ul>
+        <li><strong>No Server Uploads or Tracking:</strong> All media scanning, thumbnail previews, video playback, and deletion requests run 100% locally on your Android device. Kuccho Cleaner declares zero internet permission in v1 and never transmits your media files, filenames, metadata, or storage stats off-device.</li>
+        <li><strong>Explicit Deletion Consent:</strong> Swiping left marks an item for review only; no file is deleted until you confirm inside the review screen and approve Android's system deletion prompt where required.</li>
+        <li><strong>Local Preferences Only:</strong> Session size, display toggles, theme choice, and local freed-space counters are stored solely on your device in SharedPreferences and cleared upon uninstall.</li>
+      </ul>
+    </section>
+
     <section id="permissions">
-      <h2>3. Permissions Explained</h2>
+      <h2>4. Permissions Explained</h2>
       <p>Our apps request only the minimum permissions needed for the feature you actively trigger:</p>
       <ul>
-        <li><strong>System File Picker &amp; Open-With Intents:</strong> When you choose a file or open a document from another app, Android grants temporary access solely to that selected document. We do not scan your device storage in the background.</li>
-        <li><strong>Share &amp; Export:</strong> Exported PDF, CSV, or XLSX files are written to local temporary storage and shared only when you tap Export or Share.</li>
+        <li><strong>System File Picker &amp; Open-With Intents (SheetDoc):</strong> When you choose a file or open a document from another app, Android grants temporary access solely to that selected document. We do not scan your device storage in the background.</li>
+        <li><strong>Media Library Access (Kuccho Cleaner):</strong> Only requested after onboarding to display and delete user-selected photos, videos, and audio on-device via Android MediaStore.</li>
+        <li><strong>Share &amp; Export (SheetDoc):</strong> Exported PDF, CSV, or XLSX files are written to local temporary storage and shared only when you tap Export or Share.</li>
       </ul>
     </section>
 
     <section id="sdk-disclosures">
-      <h2>4. Advertising &amp; In-App Purchases (Where Applicable)</h2>
+      <h2>5. Advertising &amp; In-App Purchases (Where Applicable)</h2>
       <p>Specific S2Labs apps that display advertisements or offer optional Pro subscriptions use trusted third-party providers such as <strong>Google AdMob</strong> or <strong>RevenueCat</strong>. Where enabled, those SDKs may process standard device identifiers, approximate region, or purchase receipts strictly to serve ads or validate entitlements. Each app's Google Play <em>Data Safety</em> section clearly states whether those services are active.</p>
     </section>
 
     <section id="children">
-      <h2>5. Children's Privacy</h2>
+      <h2>6. Children's Privacy</h2>
       <p>Our utility applications are intended for a general audience and are not directed toward children under 13 years of age. We do not knowingly collect personal information from children.</p>
     </section>
 
     <section id="changes">
-      <h2>6. Changes to This Policy</h2>
+      <h2>7. Changes to This Policy</h2>
       <p>We may update this Privacy Policy from time to time as we launch new apps or add features. Updates will be posted on this page with an updated effective date.</p>
     </section>
 
     <section id="contact">
-      <h2>7. Contact Us</h2>
+      <h2>8. Contact Us</h2>
       <p>If you have any questions, privacy requests, or support inquiries regarding any S2Labs app, contact us at <a href="mailto:querycreates@gmail.com">querycreates@gmail.com</a>.</p>
     </section>
 
