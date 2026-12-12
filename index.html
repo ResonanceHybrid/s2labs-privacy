@@ -136,33 +136,45 @@
       </ul>
     </section>
 
+    <section id="unrot">
+      <h2>4. Unrot (com.s2labs.unrot) — On-Device Screen Time &amp; App Blocker</h2>
+      <p><strong>Unrot</strong> helps you limit screen time, reduce doomscrolling, and protect deep focus using local app limits, mindful pause overlays, focus timers, schedules, and Brain Health tracking entirely on your device.</p>
+      <ul>
+        <li><strong>100% On-Device &amp; Offline:</strong> All app usage analytics (`UsageStatsManager`), installed-app selection (`QUERY_ALL_PACKAGES`), blocking shields (`SYSTEM_ALERT_WINDOW`), focus timers, schedules, and Brain Health scores run locally on your Android device. Unrot declares zero `INTERNET` permission in v1, makes zero network calls of its own, and does not use `AccessibilityService`.</li>
+        <li><strong>No Data Collection or Exfiltration:</strong> Unrot never uploads, sells, or shares your installed-app list, usage history, schedules, pause counts, or habit logs with S2Labs or any third party.</li>
+        <li><strong>Local Preferences &amp; Counters:</strong> Selected guarded apps, schedules, daily limits, pause timers, focus streaks, onboarding quiz inputs, and daily interception counts are stored solely on your device in SharedPreferences and cleared when you uninstall the app.</li>
+        <li><strong>Google Play Store Features:</strong> Optional update checks and rating links hand off to the official Google Play Store app on your device and are governed by Google's own privacy policy.</li>
+      </ul>
+    </section>
+
     <section id="permissions">
-      <h2>4. Permissions Explained</h2>
+      <h2>5. Permissions Explained</h2>
       <p>Our apps request only the minimum permissions needed for the feature you actively trigger:</p>
       <ul>
         <li><strong>System File Picker &amp; Open-With Intents (SheetDoc):</strong> When you choose a file or open a document from another app, Android grants temporary access solely to that selected document. We do not scan your device storage in the background.</li>
         <li><strong>Media Library Access (Kuccho Cleaner):</strong> Only requested after onboarding to display and delete user-selected photos, videos, and audio on-device via Android MediaStore.</li>
+        <li><strong>Usage Access, Package Visibility, Overlay &amp; Foreground Service (Unrot):</strong> Used strictly on-device to let you choose installed apps to guard (`QUERY_ALL_PACKAGES`), read daily screen time and open counts (`PACKAGE_USAGE_STATS`), show mindful pause overlays (`SYSTEM_ALERT_WINDOW`), and keep active limits running reliably (`FOREGROUND_SERVICE_SPECIAL_USE`).</li>
         <li><strong>Share &amp; Export (SheetDoc):</strong> Exported PDF, CSV, or XLSX files are written to local temporary storage and shared only when you tap Export or Share.</li>
       </ul>
     </section>
 
     <section id="sdk-disclosures">
-      <h2>5. Advertising &amp; In-App Purchases (Where Applicable)</h2>
+      <h2>6. Advertising &amp; In-App Purchases (Where Applicable)</h2>
       <p>Specific S2Labs apps that display advertisements or offer optional Pro subscriptions use trusted third-party providers such as <strong>Google AdMob</strong> or <strong>RevenueCat</strong>. Where enabled, those SDKs may process standard device identifiers, approximate region, or purchase receipts strictly to serve ads or validate entitlements. Each app's Google Play <em>Data Safety</em> section clearly states whether those services are active.</p>
     </section>
 
     <section id="children">
-      <h2>6. Children's Privacy</h2>
+      <h2>7. Children's Privacy</h2>
       <p>Our utility applications are intended for a general audience and are not directed toward children under 13 years of age. We do not knowingly collect personal information from children.</p>
     </section>
 
     <section id="changes">
-      <h2>7. Changes to This Policy</h2>
+      <h2>8. Changes to This Policy</h2>
       <p>We may update this Privacy Policy from time to time as we launch new apps or add features. Updates will be posted on this page with an updated effective date.</p>
     </section>
 
     <section id="contact">
-      <h2>8. Contact Us</h2>
+      <h2>9. Contact Us</h2>
       <p>If you have any questions, privacy requests, or support inquiries regarding any S2Labs app, contact us at <a href="mailto:querycreates@gmail.com">querycreates@gmail.com</a>.</p>
     </section>
 
