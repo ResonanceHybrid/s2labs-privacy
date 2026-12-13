@@ -136,12 +136,12 @@
       </ul>
     </section>
 
-    <section id="unrot">
-      <h2>4. Unrot (com.s2labs.unrot) — On-Device Screen Time &amp; App Blocker</h2>
-      <p><strong>Unrot</strong> helps you limit screen time, reduce doomscrolling, and protect deep focus using local app limits, mindful pause overlays, focus timers, schedules, and Brain Health tracking entirely on your device.</p>
+    <section id="pawse">
+      <h2>4. Pawse: Limit Screen Time (com.s2labs.pawse) — On-Device Screen Time &amp; App Blocker</h2>
+      <p><strong>Pawse</strong> helps you limit screen time, reduce doomscrolling, and protect deep focus using local app limits, pause screen overlays, focus timers, schedules, and a daily Focus Score entirely on your device.</p>
       <ul>
-        <li><strong>100% On-Device &amp; Offline:</strong> All app usage analytics (`UsageStatsManager`), installed-app selection (`QUERY_ALL_PACKAGES`), blocking shields (`SYSTEM_ALERT_WINDOW`), focus timers, schedules, and Brain Health scores run locally on your Android device. Unrot declares zero `INTERNET` permission in v1, makes zero network calls of its own, and does not use `AccessibilityService`.</li>
-        <li><strong>No Data Collection or Exfiltration:</strong> Unrot never uploads, sells, or shares your installed-app list, usage history, schedules, pause counts, or habit logs with S2Labs or any third party.</li>
+        <li><strong>100% On-Device &amp; Offline:</strong> All app usage analytics (`UsageStatsManager`), installed-app selection (scoped launcher `&lt;queries&gt;`, no `QUERY_ALL_PACKAGES`), blocking shields (`SYSTEM_ALERT_WINDOW`), focus timers, schedules, and Focus Scores run locally on your Android device. Pawse declares zero `INTERNET` permission in v1, makes zero network calls of its own, and does not use `AccessibilityService`.</li>
+        <li><strong>No Data Collection or Exfiltration:</strong> Pawse never uploads, sells, or shares your installed-app list, usage history, schedules, pause counts, or mood check-ins with S2Labs or any third party.</li>
         <li><strong>Local Preferences &amp; Counters:</strong> Selected guarded apps, schedules, daily limits, pause timers, focus streaks, onboarding quiz inputs, and daily interception counts are stored solely on your device in SharedPreferences and cleared when you uninstall the app.</li>
         <li><strong>Google Play Store Features:</strong> Optional update checks and rating links hand off to the official Google Play Store app on your device and are governed by Google's own privacy policy.</li>
       </ul>
@@ -153,7 +153,7 @@
       <ul>
         <li><strong>System File Picker &amp; Open-With Intents (SheetDoc):</strong> When you choose a file or open a document from another app, Android grants temporary access solely to that selected document. We do not scan your device storage in the background.</li>
         <li><strong>Media Library Access (Kuccho Cleaner):</strong> Only requested after onboarding to display and delete user-selected photos, videos, and audio on-device via Android MediaStore.</li>
-        <li><strong>Usage Access, Package Visibility, Overlay &amp; Foreground Service (Unrot):</strong> Used strictly on-device to let you choose installed apps to guard (`QUERY_ALL_PACKAGES`), read daily screen time and open counts (`PACKAGE_USAGE_STATS`), show mindful pause overlays (`SYSTEM_ALERT_WINDOW`), and keep active limits running reliably (`FOREGROUND_SERVICE_SPECIAL_USE`).</li>
+        <li><strong>Usage Access, Package Visibility, Overlay &amp; Foreground Service (Pawse):</strong> Used strictly on-device to let you choose installed apps to limit (scoped launcher `&lt;queries&gt;`), read daily screen time and open counts (`PACKAGE_USAGE_STATS`), show pause screen overlays (`SYSTEM_ALERT_WINDOW`), and keep active limits running reliably (`FOREGROUND_SERVICE_SPECIAL_USE`).</li>
         <li><strong>Share &amp; Export (SheetDoc):</strong> Exported PDF, CSV, or XLSX files are written to local temporary storage and shared only when you tap Export or Share.</li>
       </ul>
     </section>
